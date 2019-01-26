@@ -4,8 +4,9 @@
 
 ### Resources
 
-- Temperature
+- Temperature (heating / air conditioning)
 - Sunlight
+- Maintenance 
 
 
 
