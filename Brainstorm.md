@@ -1,6 +1,9 @@
 
 # Title Brainstorms
 - Slumlord Millionaire
+- Relationship Realtor
+- LandLORD
+
 
 ### Resources
 
