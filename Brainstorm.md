@@ -3,7 +3,7 @@
 - Slumlord Millionaire
 - Relationship Realtor
 - LandLORD
-
+- Crisp Condo's
 
 ### Resources
 
